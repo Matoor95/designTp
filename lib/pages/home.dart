@@ -74,7 +74,50 @@ class _HomePageState extends State<HomePage> {
 
                 ) ,
 
-              )
+              ),
+              SizedBox(height: 10.0,),
+              Card(
+                color: Colors.white,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(16.0)
+                ),
+                child: Padding(
+                  padding: EdgeInsets.all(16.0),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text("Progess",style: TextStyle(fontSize: 20.0, color: Colors.blue),),
+                          SizedBox(height: 10.0,),
+                          Text("25 %", style: TextStyle(fontSize: 15.0, color: Colors.grey),)
+                        ],
+                      ),
+                      CircularProgressIndicator(
+                        value: 0.3,
+                        backgroundColor: Colors.grey[300],
+                        valueColor: AlwaysStoppedAnimation<Color>(Colors.blue),
+                      )
+                    ],
+
+                  ),
+                  ),
+
+              ),
+              SizedBox(height: 10.0,),
+              ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  padding: EdgeInsets.symmetric(horizontal: 50, vertical: 10),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(20.0)
+                  )
+                ),
+                onPressed: (){}, 
+                child: Text("View More", style: TextStyle(color: Colors.blue),)
+                )
+
+
 
             ],
 
